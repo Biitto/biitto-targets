@@ -78,7 +78,7 @@ const $ = id => document.getElementById(id);
 const n = $("n"), hitCount = $("hitCount"), amt = $("amt"), res = $("res");
 // Fallback values shown instantly, and kept if the server can't be reached.
 // Keep them in sync with netlify/lib/config.mjs
-let TARGET = 47, price = 0;
+let TARGET = 47724, price = 0;
 // Used ONLY when the server (/api/state) is not available. Set START to the exact UTC time
 // you published this target; price moves before START never count.
 // true = show the HIT state (blue background, "HIT", 3,001). false = normal live mode.
