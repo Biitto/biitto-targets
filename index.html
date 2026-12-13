@@ -82,7 +82,7 @@ let TARGET = 47724, price = 0;
 // Used ONLY when the server (/api/state) is not available. Set START to the exact UTC time
 // you published this target; price moves before START never count.
 // true = show the HIT state (blue background, "HIT", 3,001). false = normal live mode.
-const FORCE_HIT = true;
+const FORCE_HIT = false;
 const START = "2026-12-13T00:00:00Z";
 let serverOK = false, from = Math.ceil(Date.parse(START) / 60000) * 60000, up = null, localHit = false;
 const FALLBACK_HITS = 3000;
